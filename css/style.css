@@ -26,7 +26,6 @@
   --driply-card-dark: #0d3048;
   --driply-mint: #45c9a5;
   --driply-sun: #ffba43;
-  --driply-peach: #ffdfca;
   --white: #ffffff;
   --ink: #082f49;
   --body: #294e63;
@@ -381,17 +380,17 @@ p { margin: 0 0 1em; }
 .insight-stamp strong { font-family: "Fredoka"; font-size: 3rem; }
 .insight-stamp span { font-size: .72rem; font-weight: 900; line-height: 1.1; text-transform: uppercase; }
 
-.share-section { overflow: hidden; background: var(--driply-peach); }
+.share-section { overflow: hidden; background: linear-gradient(135deg, var(--driply-blue-100) 0%, var(--driply-blue-50) 58%, #c7ecff 100%); }
 .share-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(56px, 8vw, 120px); }
 .share-card-wrap { position: relative; width: min(450px, 90%); margin-inline: auto; padding: 14px; border-radius: 42px; background: rgba(255, 255, 255, .68); box-shadow: var(--shadow-lg); transform: rotate(-3deg); }
 .share-card-wrap img { border-radius: 30px; }
 .share-tag { position: absolute; padding: 10px 15px; border-radius: var(--radius-pill); background: var(--ink); color: var(--white); font-family: "Fredoka"; font-weight: 650; letter-spacing: .06em; box-shadow: var(--shadow-sm); }
 .share-tag-one { top: 18%; left: -16%; transform: rotate(-12deg); }
 .share-tag-two { right: -18%; top: 48%; transform: rotate(10deg); background: var(--driply-blue-600); }
-.share-tag-three { bottom: 12%; left: -13%; transform: rotate(7deg); background: var(--driply-mint); color: var(--ink); }
+.share-tag-three { bottom: 12%; left: -13%; transform: rotate(7deg); background: var(--driply-blue-300); color: var(--ink); }
 .share-quote { padding-left: 20px; border-left: 5px solid var(--driply-blue-600); color: var(--ink); font-family: "Fredoka"; font-size: 1.5rem !important; font-weight: 650; }
 
-.privacy-section { background: #dff8ef; }
+.privacy-section { background: linear-gradient(155deg, var(--white) 0%, var(--driply-blue-50) 48%, var(--driply-blue-100) 100%); }
 .privacy-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: clamp(56px, 8vw, 120px); }
 .privacy-shot { width: min(520px, 100%); justify-self: center; margin: 0; padding: 14px; border: 1px solid rgba(8, 47, 73, .09); border-radius: 42px; background: rgba(255, 255, 255, .68); box-shadow: var(--shadow-lg); transform: rotate(2deg); }
 .privacy-shot img { border-radius: 30px; }
