@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Driply | Drink. Tap. Driply does the math.</title>
+  <meta name="description" content="Driply is a playful hydration companion for quick drink logging, activity-aware goals, adaptive reminders, local insights and shareable progress cards.">
+  <meta name="theme-color" content="#f1faff">
+  <meta property="og:title" content="Driply | Hydration that moves with you">
+  <meta property="og:description" content="Track water, adjust your goal around movement, and see your little wins add up.">
+  <meta property="og:image" content="assets/screenshots/processed/share-card.webp">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="./">
+  <link rel="icon" href="assets/icons/driply-app-icon.png">
+  <link rel="preload" href="assets/fonts/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="Driply home">
+        <img src="assets/icons/driply-app-icon.png" width="44" height="44" alt="">
+        <span>driply</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-panel" id="nav-panel" aria-label="Main navigation" data-nav-panel>
+        <a href="#how">How it works</a>
+        <a href="#onboarding">Set up</a>
+        <a href="#activities">Activities</a>
+        <a href="#insights">Insights</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="nav-cta" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-bubble hero-bubble-one" aria-hidden="true"></div>
+      <div class="hero-bubble hero-bubble-two" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Your daily hydration sidekick</p>
+          <h1>Drink your water.<br><span>We’ll do the math.</span></h1>
+          <p class="hero-lead">Log drinks in a tap, let movement update today’s goal, and keep the whole plan where it belongs: with you.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#log-demo">Try the tiny tap</a>
+            <a class="button button-ghost" href="#activities">See activities <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="store-row" aria-label="App availability">
+            <!-- Replace with public store links when Driply is released. -->
+            <span class="store-button" aria-disabled="true"><small>App stores</small><strong>Coming soon</strong></span>
+            <p>No pretend links. Just a bottle on standby.</p>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Real Driply app dashboard showing 1.4 litres logged">
+          <div class="big-number" aria-hidden="true">1.4<span>L</span></div>
+          <figure class="phone-shot phone-shot-main">
+            <img src="assets/screenshots/processed/screen-today.webp" width="920" height="1901" alt="Driply Today screen showing 1.4 litres of a 3.9 litre activity-adjusted goal" fetchpriority="high">
+          </figure>
+          <div class="float-chip float-log"><span>+</span>250 ml</div>
+          <div class="float-chip float-activity"><span>🏃</span> Running <b>+1 L</b></div>
+          <div class="float-note">36% hydrated<br><span>Small sips count.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="onboarding section" id="onboarding">
+      <div class="wrap onboarding-heading reveal">
+        <div>
+          <p class="eyebrow">10 small steps, one personal plan</p>
+          <h2>Set it up once.<br>Then just drink your water.</h2>
+        </div>
+        <p>Driply learns the shape of your day before the first sip. The setup stays on your device, and the starting goal remains yours to adjust.</p>
+      </div>
+
+      <div class="wrap onboarding-story">
+        <div class="onboarding-screens reveal" aria-label="Real Driply onboarding screens">
+          <figure class="onboarding-phone onboarding-phone-welcome">
+            <img src="assets/screenshots/processed/onboarding-welcome.webp" width="920" height="1901" alt="Driply welcome screen asking what to call the user" loading="lazy">
+          </figure>
+          <figure class="onboarding-phone onboarding-phone-activity">
+            <img src="assets/screenshots/processed/onboarding-activities.webp" width="920" height="1901" alt="Driply onboarding activity selection with configurable movement boosts" loading="lazy">
+          </figure>
+          <figure class="onboarding-phone onboarding-phone-reminder">
+            <img src="assets/screenshots/processed/onboarding-reminders.webp" width="920" height="1901" alt="Driply onboarding reminder step showing a day of small hydration reminders" loading="lazy">
+          </figure>
+          <figure class="onboarding-phone onboarding-phone-goal">
+            <img src="assets/screenshots/processed/onboarding-goal.webp" width="920" height="1901" alt="Driply onboarding starting goal screen with an editable 2.5 litre estimate" loading="lazy">
+          </figure>
+          <span class="water-path" aria-hidden="true"></span>
+        </div>
+
+        <ol class="setup-steps reveal">
+          <li>
+            <span>01</span>
+            <div><h3>Tell Driply the basics.</h3><p>Add a nickname, weight, age and personalization choice. Weight can be entered in kilograms or pounds.</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><h3>Shape it around your day.</h3><p>Choose wake and finish times, usual bottle size, one or more activities, and each activity’s hydration boost.</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><h3>Choose what helps.</h3><p>Optionally add a full or compact widget, turn on notification permission, and choose light, dark or system appearance.</p></div>
+          </li>
+          <li>
+            <span>04</span>
+            <div><h3>Review the starting goal.</h3><p>Driply makes a weight-based estimate refined by age and personalization choice, rounded to 50 ml. Adjust it before heading to Today.</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="wrap onboarding-strip reveal">
+        <div><strong>10</strong><span>onboarding screens</span></div>
+        <p>Nickname → weight → age &amp; personalization → daily schedule → activities → bottle → widgets → reminders → appearance → goal</p>
+        <span>No account required.</span>
+      </div>
+    </section>
+
+    <section class="logging-section section" id="log-demo">
+      <div class="wrap logging-grid">
+        <div class="section-copy light-copy logging-intro reveal">
+          <p class="eyebrow eyebrow-light">Tiny tap. Real progress.</p>
+          <h2>Water logging<br><span class="logging-title-line">without the life admin.</span></h2>
+          <p>Use the same quick amounts found in Driply: 250 ml, 500 ml, or your saved bottle. Try it here. The bottle size in this demo is 650 ml.</p>
+        </div>
+
+        <div class="app-detail-shot reveal">
+          <img src="assets/screenshots/processed/quick-add-focus.webp" width="920" height="1901" alt="Full Driply Today screen with Drink Water, quick-add and activity controls" loading="lazy">
+        </div>
+
+        <div class="tap-demo reveal" aria-labelledby="tap-demo-title">
+          <div class="demo-topline"><span id="tap-demo-title">Today</span><span data-demo-message>Ready when you are.</span></div>
+          <div class="demo-meter-row">
+            <div class="progress-ring" data-progress-ring aria-hidden="true"><div><strong data-demo-percent>31%</strong><span>hydrated</span></div></div>
+            <div class="demo-total"><small>You’ve logged</small><strong data-demo-total>900 ml</strong><span>of 2.9 L</span></div>
+          </div>
+          <div class="quick-buttons" aria-label="Hydration demo amounts">
+            <button type="button" data-water="250">+250</button>
+            <button type="button" data-water="500">+500</button>
+            <button type="button" data-water="650">+Bottle</button>
+          </div>
+          <div class="water-track" aria-hidden="true"><span data-water-fill></span></div>
+          <button class="reset-demo" type="button" data-water-reset>Reset demo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey section" id="how">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A day, in drops</p>
+          <h2>Your goal isn’t a poster on the wall. It moves.</h2>
+          <p>Driply starts with your daily target, tracks what’s left, then reshapes the remaining plan around the time you have.</p>
+        </div>
+        <div class="journey-line reveal" role="list" aria-label="Example hydration journey">
+          <article role="listitem"><span>07:00</span><strong>Morning</strong><b>450 ml</b><small>First sip logged</small></article>
+          <article role="listitem"><span>12:30</span><strong>Lunch</strong><b>1.1 L</b><small>Progress updates</small></article>
+          <article class="journey-activity" role="listitem"><span>15:00</span><strong>Running added</strong><b>+1 L</b><small>Goal adjusts</small></article>
+          <article role="listitem"><span>20:00</span><strong>Evening</strong><b>Goal complete</b><small>Very aquatic of you.</small></article>
+        </div>
+        <div class="goal-callout reveal">
+          <img src="assets/screenshots/processed/dashboard-focus.webp" width="920" height="1901" alt="Full Driply Today screen with its filling water droplet and hydration progress" loading="lazy">
+          <div><p>Logged</p><strong>1.4 L</strong></div>
+          <div><p>Activity boost</p><strong>+1 L</strong></div>
+          <div><p>Today’s goal</p><strong>3.9 L</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="activities section" id="activities">
+      <div class="wrap activities-grid">
+        <div class="activity-copy reveal">
+          <p class="eyebrow">Hydration that moves with you</p>
+          <h2>Your day changed.<br>Your goal noticed.</h2>
+          <p>Select one or several activities. Each real Driply activity adds its own configurable boost to today’s base goal.</p>
+          <div class="activity-equation" aria-live="polite">
+            <div><span>Base goal</span><strong>2.9 L</strong></div>
+            <div data-activity-lines><span>No movement added</span><strong>+0 ml</strong></div>
+            <div class="equation-total"><span>Today’s goal</span><strong data-activity-total>2.9 L</strong></div>
+          </div>
+          <p class="activity-message" data-activity-message>Pick what your day looks like.</p>
+        </div>
+
+        <div class="activity-demo reveal">
+          <div class="activity-chips" role="group" aria-label="Choose activities for the goal demo">
+            <button type="button" aria-pressed="false" data-activity="gym" data-boost="1500"><span>🏋️</span> Gym <b>+1.5 L</b></button>
+            <button type="button" aria-pressed="false" data-activity="pilates" data-boost="500"><span>🧘</span> Pilates <b>+500 ml</b></button>
+            <button type="button" aria-pressed="false" data-activity="cardio" data-boost="750"><span>❤️</span> Cardio <b>+750 ml</b></button>
+            <button type="button" aria-pressed="false" data-activity="running" data-boost="1000"><span>🏃</span> Running <b>+1 L</b></button>
+            <button type="button" aria-pressed="false" data-activity="cycling" data-boost="750"><span>🚴</span> Cycling <b>+750 ml</b></button>
+            <button type="button" aria-pressed="false" data-activity="sports" data-boost="750"><span>⚽</span> Sports <b>+750 ml</b></button>
+          </div>
+          <div class="activity-water" aria-hidden="true"><span data-activity-water></span><b data-activity-water-label>2.9 L</b></div>
+        </div>
+      </div>
+
+      <div class="wrap screenshot-stage reveal">
+        <figure class="picker-shot">
+          <img src="assets/screenshots/processed/activity-picker.webp" width="920" height="1901" alt="Driply activity picker with Gym, Pilates, Cardio, Running, Cycling and Sports" loading="lazy">
+          <figcaption>Choose the activities you want within reach.</figcaption>
+        </figure>
+        <figure class="running-shot">
+          <img src="assets/screenshots/processed/activity-running.webp" width="920" height="1901" alt="Driply Today screen with Running active and a one litre movement boost" loading="lazy">
+          <figcaption>Tap once. Today’s target updates.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reminders section" id="reminders">
+      <div class="wrap reminder-grid">
+        <div class="reminder-art reveal">
+          <div class="notification-card"><span>💧</span><div><strong>Tiny sip break</strong><p>400 ml keeps you right on track.</p></div><small>now</small></div>
+          <img src="assets/screenshots/processed/reminders-focus.webp" width="920" height="1901" alt="Driply schedule settings with wake time, finish time, reminders, reminder style and quiet hours" loading="lazy">
+        </div>
+        <div class="section-copy light-copy reveal">
+          <p class="eyebrow eyebrow-light">Reminders with a memory</p>
+          <h2>Missed a sip?<br>Driply recalculates.</h2>
+          <p>After each drink, Driply reschedules the remaining hydration plan. Set your wake time, finish time, quiet hours and reminder style.</p>
+          <ul class="check-list">
+            <li>Gentle, normal or minimal reminder styles</li>
+            <li>Quiet hours that stay quiet</li>
+            <li>Quick actions from notifications and widgets</li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap widget-ribbon reveal">
+        <div><p>Prefer the home screen?</p><h3>One widget. Two very useful taps.</h3></div>
+        <div class="widget-visuals" aria-label="Driply home-screen widgets">
+          <img class="widget-full" src="assets/screenshots/processed/widget-full.webp" width="920" height="488" alt="Full Driply widget with daily progress and quick-add buttons" loading="lazy">
+          <img class="widget-compact" src="assets/screenshots/processed/widget-compact.webp" width="216" height="521" alt="Compact Driply widget with hydration progress and quick-add button" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="insights section" id="insights">
+      <div class="wrap insights-grid">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Little wins, adding up</p>
+          <h2>Progress you can actually understand.</h2>
+          <p>Switch between week, month and year. See intake, daily average, goal days, completion, activity days, streaks and earned achievements.</p>
+          <div class="insight-pills" aria-label="Available Driply insights"><span>Week / Month / Year</span><span>Goal days</span><span>Streaks</span><span>Achievements</span></div>
+        </div>
+        <div class="insight-collage reveal">
+          <figure><img src="assets/screenshots/processed/screen-insights.webp" width="920" height="1901" alt="Driply Insights screen with a weekly chart and progress summary" loading="lazy"></figure>
+          <figure><img src="assets/screenshots/processed/achievements-focus.webp" width="920" height="1901" alt="Driply achievements showing unlocked hydration milestones" loading="lazy"></figure>
+          <div class="insight-stamp"><strong>2</strong><span>achievements<br>unlocked</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="share-section section" id="share">
+      <div class="wrap share-grid">
+        <div class="share-card-wrap reveal">
+          <img src="assets/screenshots/processed/share-card.webp" width="920" height="1901" alt="A real Driply daily share card screen showing hydration progress, running and drink count" loading="lazy">
+          <span class="share-tag share-tag-one">STORY</span>
+          <span class="share-tag share-tag-two">SQUARE</span>
+          <span class="share-tag share-tag-three">POST</span>
+        </div>
+        <div class="section-copy reveal">
+          <p class="eyebrow">Receipts, but make them watery</p>
+          <h2>Your hydration era deserves a recap.</h2>
+          <p>Create daily, weekly, monthly or yearly progress cards. Choose Story, Square or Post, then give it an Aqua, Pool, Cloud, Deep Sea, Bubbles, Minimal or Gym look.</p>
+          <p class="share-quote">“Still made waves today.”</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy-section section" id="privacy">
+      <div class="wrap privacy-grid">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Privacy is a feature</p>
+          <h2>Your water.<br>Your phone.<br>Your data.</h2>
+          <p>Version 1 works without an account or Driply server. Your profile and hydration records stay on this device. No ads, analytics or cross-app tracking.</p>
+          <a class="text-link" href="privacy.html">Read the Privacy Policy <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="privacy-shot reveal">
+          <img src="assets/screenshots/processed/privacy-focus.webp" width="920" height="1901" alt="Full Driply Device and privacy settings screen showing local storage, export and deletion controls" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="final-cta" id="download">
+      <div class="final-water" aria-hidden="true"></div>
+      <div class="wrap final-cta-inner reveal">
+        <img src="assets/icons/driply-app-icon.png" width="92" height="92" alt="Driply app icon">
+        <p class="eyebrow eyebrow-light">Bottle nearby?</p>
+        <h2>Drink more water.<br>Think about it less.</h2>
+        <p>Driply 1.0 is getting ready for the app stores.</p>
+        <!-- Replace with verified App Store / Google Play links at release. -->
+        <span class="button button-light" aria-disabled="true">Coming soon</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><a class="brand brand-footer" href="#top"><img src="assets/icons/driply-app-icon.png" width="40" height="40" alt=""><span>driply</span></a><p>Drink. Tap. Driply does the math. 💧</p></div>
+      <nav aria-label="Footer navigation"><a href="#how">How it works</a><a href="#activities">Activities</a><a href="#insights">Insights</a><a href="privacy.html">Privacy Policy</a></nav>
+      <p class="copyright">© <span data-year>2026</span> Driply</p>
+    </div>
+  </footer>
+</body>
+</html>
