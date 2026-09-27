@@ -20,7 +20,7 @@
 
   navPanel?.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 760) closeMenu();
+    if (window.innerWidth > 980) closeMenu();
   });
 
   document.querySelectorAll('[data-year]').forEach((node) => {
